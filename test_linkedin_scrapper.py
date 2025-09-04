@@ -56,3 +56,7 @@ def test_scrape_linkedin_jobs_job_locations():
     location = "san francisco"
     results = scrape_linkedin_jobs("software engineer", location)
     assert all(location.lower() in job["location"].lower() for job in results)
+
+
+    #python Linkedin_Scrapper.py "Software Engineer" "Nairobi,Kenya" --config scraper_config.json
+
